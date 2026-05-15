@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<!-- Task 6: HTML Text Formatting Tags -->
+<!-- Demonstrates <b>, <i>, <u>, <strike>, <sub>, and <sup> tags -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 - Text Formatting Tags</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            max-width: 860px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #222;
+            line-height: 1.8;
+        }
+
+        h1 {
+            color: #2d2d2d;
+            border-left: 6px solid #e74c3c;
+            padding-left: 15px;
+        }
+
+        .label {
+            font-size: 12px;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Individual tag demo cards */
+        .tag-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 25px 30px;
+            margin: 18px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            border-top: 4px solid;
+        }
+
+        /* Each card gets a different accent colour */
+        .card-b      { border-color: #e74c3c; }
+        .card-i      { border-color: #e67e22; }
+        .card-u      { border-color: #27ae60; }
+        .card-strike { border-color: #8e44ad; }
+        .card-sub    { border-color: #2980b9; }
+        .card-sup    { border-color: #c0392b; }
+
+        .tag-card h2 {
+            margin-top: 0;
+            font-size: 1em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #555;
+        }
+
+        /* The code/syntax badge */
+        .syntax {
+            display: inline-block;
+            background: #f0f0f0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 2px 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            color: #c0392b;
+            margin: 4px 2px;
+        }
+
+        /* Demo output area */
+        .demo-output {
+            background: #fafafa;
+            border: 1px dashed #ccc;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin-top: 12px;
+            font-size: 1.1em;
+        }
+
+        .note {
+            font-size: 0.88em;
+            color: #777;
+            margin-top: 8px;
+        }
+
+        /* Combined example at the bottom */
+        .combined {
+            background: #fff;
+            border: 2px solid #2d2d2d;
+            border-radius: 10px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+        .combined h2 {
+            margin-top: 0;
+            color: #2d2d2d;
+        }
+
+        .combined p {
+            font-size: 1.05em;
+            line-height: 2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p class="label">Task 6 &mdash; Text Formatting Tags</p>
+    <h1>HTML Text Formatting Tags</h1>
+
+    <!-- ==================== <b> TAG ==================== -->
+    <div class="tag-card card-b">
+        <h2>&lt;b&gt; — Bold Text</h2>
+
+        <!-- Syntax display -->
+        <span class="syntax">&lt;b&gt;</span> text <span class="syntax">&lt;/b&gt;</span>
+
+        <!-- Live demo output -->
+        <div class="demo-output">
+            This is <b>bold text</b> using the &lt;b&gt; tag.<br>
+            Only <b>these words</b> are bold; the rest are normal.
+        </div>
+
+        <!-- Explanation note -->
+        <p class="note">
+            The &lt;b&gt; tag makes text <b>visually bold</b> without conveying any extra importance.
+            For semantic importance, use &lt;strong&gt; instead.
+        </p>
+    </div>
+
+    <!-- ==================== <i> TAG ==================== -->
+    <div class="tag-card card-i">
+        <h2>&lt;i&gt; — Italic Text</h2>
+
+        <span class="syntax">&lt;i&gt;</span> text <span class="syntax">&lt;/i&gt;</span>
+
+        <div class="demo-output">
+            This is <i>italic text</i> using the &lt;i&gt; tag.<br>
+            Scientific names like <i>Homo sapiens</i> are often italicised.<br>
+            Foreign words such as <i>bonjour</i> also use italic style.
+        </div>
+
+        <p class="note">
+            The &lt;i&gt; tag renders text in <i>italic</i> style. For semantic emphasis,
+            prefer &lt;em&gt;.
+        </p>
+    </div>
+
+    <!-- ==================== <u> TAG ==================== -->
+    <div class="tag-card card-u">
+        <h2>&lt;u&gt; — Underlined Text</h2>
+
+        <span class="syntax">&lt;u&gt;</span> text <span class="syntax">&lt;/u&gt;</span>
+
+        <div class="demo-output">
+            This is <u>underlined text</u> using the &lt;u&gt; tag.<br>
+            It is commonly used to mark <u>proper nouns</u> or <u>spelling errors</u>.
+        </div>
+
+        <p class="note">
+            The &lt;u&gt; tag draws a line <u>underneath</u> text. Avoid using it for links, as
+            underlined text is typically associated with hyperlinks in web pages.
+        </p>
+    </div>
+
+    <!-- ==================== <strike> TAG ==================== -->
+    <div class="tag-card card-strike">
+        <h2>&lt;strike&gt; — Strikethrough Text</h2>
+
+        <span class="syntax">&lt;strike&gt;</span> text <span class="syntax">&lt;/strike&gt;</span>
+
+        <div class="demo-output">
+            Original price: <strike>Rs. 2,500</strike> &nbsp; Now: <b>Rs. 1,800</b><br>
+            The answer is <strike>42</strike> &nbsp; <b>24</b>.<br>
+            Task status: <strike>Pending</strike> &nbsp; &#10003; Done!
+        </div>
+
+        <p class="note">
+            The &lt;strike&gt; tag draws a horizontal line <strike>through the text</strike>.
+            In HTML5 it is deprecated; the modern equivalent is &lt;s&gt; or &lt;del&gt;.
+            However, &lt;strike&gt; is still widely understood and used in older coursework.
+        </p>
+    </div>
+
+    <!-- ==================== <sub> TAG ==================== -->
+    <div class="tag-card card-sub">
+        <h2>&lt;sub&gt; — Subscript Text</h2>
+
+        <span class="syntax">&lt;sub&gt;</span> text <span class="syntax">&lt;/sub&gt;</span>
+
+        <div class="demo-output">
+            Water molecule: H<sub>2</sub>O<br>
+            Carbon dioxide: CO<sub>2</sub><br>
+            Sulfuric acid: H<sub>2</sub>SO<sub>4</sub><br>
+            Glucose: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>
+        </div>
+
+        <p class="note">
+            The &lt;sub&gt; tag renders text slightly <sub>below</sub> the normal baseline
+            and in a smaller font. Used for chemical formulas, mathematical notation, and footnotes.
+        </p>
+    </div>
+
+    <!-- ==================== <sup> TAG ==================== -->
+    <div class="tag-card card-sup">
+        <h2>&lt;sup&gt; — Superscript Text</h2>
+
+        <span class="syntax">&lt;sup&gt;</span> text <span class="syntax">&lt;/sup&gt;</span>
+
+        <div class="demo-output">
+            Area of a square: a<sup>2</sup><br>
+            Pythagorean theorem: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup><br>
+            Speed of light: 3 &times; 10<sup>8</sup> m/s<br>
+            Footnote reference<sup>1</sup> in academic writing.
+        </div>
+
+        <p class="note">
+            The &lt;sup&gt; tag renders text slightly <sup>above</sup> the normal baseline
+            and in a smaller font. Used for exponents, ordinal indicators, and footnote references.
+        </p>
+    </div>
+
+    <!-- ==================== COMBINED EXAMPLE ==================== -->
+    <div class="combined">
+        <h2>&#9733; Combined Example — All Tags Together</h2>
+
+        <!-- A paragraph using every formatting tag at least once -->
+        <p>
+            <b>Albert Einstein</b> was born on <u>14 March 1879</u>. His famous equation,
+            <i>E = mc<sup>2</sup></i>, relates energy and mass — where <i>c</i> is the
+            speed of light (approximately 3 &times; 10<sup>8</sup> m/s). Water, written as
+            H<sub>2</sub>O, is essential for all life. Many old theories have been
+            <strike>proven wrong</strike> and replaced by better ones. Einstein's work was
+            <b><i>extraordinary</i></b> and <u>changed physics forever</u>.
+        </p>
+
+        <p>
+            <!-- Pricing example combining strike and b -->
+            Lab manual price: <strike>Rs. 500</strike> &nbsp; <b>Rs. 350</b>
+            (discount applied for <sub>enrolled</sub> students<sup>*</sup>).
+        </p>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Lab Tasks</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+      overflow: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 50%;
+      top: -150px;
+      left: -150px;
+      filter: blur(40px);
+    }
+
+    body::after {
+      content: "";
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: rgba(59, 130, 246, 0.15);
+      border-radius: 50%;
+      bottom: -120px;
+      right: -120px;
+      filter: blur(40px);
+    }
+
+    .container {
+      width: 90%;
+      max-width: 700px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 24px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      color: #ffffff;
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    p {
+      color: #cbd5e1;
+      text-align: center;
+      margin-bottom: 35px;
+      font-size: 1rem;
+    }
+
+    .task-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .task-link {
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      padding: 18px 20px;
+      border-radius: 16px;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .task-link:hover {
+      transform: translateY(-5px) scale(1.02);
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+    }
+
+    .arrow {
+      font-size: 1.2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .task-link:hover .arrow {
+      transform: translateX(6px);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>HTML Lab Tasks</h1>
+    <p>Select any task below to open the corresponding HTML file.</p>
+
+    <div class="task-list">
+
+      <a href="task1_basic_structure.html" class="task-link">
+        Task 1 - Basic Structure
+        <span class="arrow">➜</span>
+      </a>
+
+      <a href="task2_paragraphs.html" class="task-link">
+        Task 2 - Paragraphs
+        <span class="arrow">➜</span>
+      </a>
+
+      <a href="task3_headings.html" class="task-link">
+        Task 3 - Headings
+        <span class="arrow">➜</span>
+      </a>
+
+      <a href="task4_line_breaks.html" class="task-link">
+        Task 4 - Line Breaks
+        <span class="arrow">➜</span>
+      </a>
+
+      <a href="task5_preformatted.html" class="task-link">
+        Task 5 - Preformatted
+        <span class="arrow">➜</span>
+      </a>
+
+      <a href="task6_formatting.html" class="task-link">
+        Task 6 - Formatting
+        <span class="arrow">➜</span>
+      </a>
+
+    </div>
+  </div>
+
+</body>
+</html>

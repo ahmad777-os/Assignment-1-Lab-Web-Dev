@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- Task 5: Preformatted Text using the <pre> Element -->
+<!-- The <pre> tag preserves ALL whitespace, spaces, tabs, and newlines exactly as typed -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5 - Preformatted Text</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            max-width: 860px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.7;
+        }
+
+        h1 {
+            color: #58a6ff;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+        }
+
+        .label {
+            font-size: 12px;
+            color: #8b949e;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 20px 0;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #58a6ff;
+            font-size: 0.95em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Styling the <pre> element to look like a code block */
+        pre {
+            background-color: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            padding: 20px;
+            overflow-x: auto;                /* horizontal scroll if needed */
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.95em;
+            color: #e6edf3;
+            line-height: 1.6;
+            white-space: pre;               /* preserves whitespace (default for pre) */
+        }
+
+        /* Colour highlights for the ASCII art */
+        .green  { color: #3fb950; }
+        .yellow { color: #d29922; }
+        .blue   { color: #58a6ff; }
+        .red    { color: #f85149; }
+    </style>
+</head>
+
+<body>
+
+    <p class="label">Task 5 &mdash; Preformatted Text</p>
+    <h1>Using the &lt;pre&gt; Element</h1>
+
+    <!-- Explanation card -->
+    <div class="card">
+        <h3>What is &lt;pre&gt;?</h3>
+        <p>
+            The <strong>&lt;pre&gt;</strong> element displays text <em>exactly</em> as it is written
+            in the HTML file — preserving all spaces, tabs, and line breaks. The browser renders the
+            content in a <strong>monospace font</strong> by default. This makes it ideal for
+            displaying source code, ASCII art, tables of data, and poetry.
+        </p>
+        <p>
+            Without &lt;pre&gt;, HTML collapses all consecutive whitespace into a single space
+            and ignores line breaks in the source code.
+        </p>
+    </div>
+
+    <!-- Example 1: Python code block -->
+    <div class="card">
+        <h3>Example 1 — Source Code Display</h3>
+
+        <!-- The indentation and spacing inside <pre> is preserved exactly -->
+        <pre>
+# Python Program to calculate factorial
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+# Main program
+number = 5
+result = factorial(number)
+print(f"Factorial of {number} is: {result}")
+        </pre>
+    </div>
+
+    <!-- Example 2: A simple text table -->
+    <div class="card">
+        <h3>Example 2 — Text-Based Table (spaces preserved)</h3>
+
+        <pre>
++-----------------+----------+-----------+
+| Student Name    |  Marks   |   Grade   |
++-----------------+----------+-----------+
+| Ali Hassan      |   85     |    A      |
+| Sara Khan       |   72     |    B      |
+| Usman Tariq     |   91     |    A+     |
+| Fatima Malik    |   60     |    C      |
+| Bilal Ahmed     |   78     |    B+     |
++-----------------+----------+-----------+
+        </pre>
+    </div>
+
+    <!-- Example 3: ASCII art -->
+    <div class="card">
+        <h3>Example 3 — ASCII Art (all spacing preserved)</h3>
+
+        <pre>
+        *
+       ***
+      *****
+     *******
+    *********
+   ***********
+  *************
+ ***************
+*****************
+       | |
+       | |
+      _| |_
+     |_____|
+
+   A  Christmas Tree
+   Built with ASCII!
+        </pre>
+    </div>
+
+    <!-- Example 4: Poem with exact spacing -->
+    <div class="card">
+        <h3>Example 4 — Poem with Exact Indentation</h3>
+
+        <pre>
+        The Road Not Taken
+        -- Robert Frost (excerpt)
+
+Two roads diverged in a yellow wood,
+      And sorry I could not travel both
+And be one traveler, long I stood
+      And looked down one as far as I could
+To where it bent in the undergrowth;
+        </pre>
+    </div>
+
+</body>
+
+</html>

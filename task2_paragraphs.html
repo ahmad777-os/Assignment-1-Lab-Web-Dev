@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!-- Task 2: Paragraph Tags using <p> -->
+<!-- Demonstrates how the <p> tag creates blocks of text with spacing -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 - Paragraph Tags</title>
+
+    <style>
+        body {
+            font-family: Georgia, serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f0f4f8;
+            color: #222;
+            line-height: 1.8;
+        }
+
+        h1 {
+            border-bottom: 3px solid #4a90d9;
+            padding-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .label {
+            font-size: 12px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Each <p> tag naturally gets top and bottom margin from the browser */
+        p {
+            background-color: #fff;
+            padding: 15px 20px;
+            border-left: 4px solid #4a90d9;
+            margin: 15px 0;
+            border-radius: 0 6px 6px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p class="label">Task 2 &mdash; Paragraph Tags</p>
+    <h1>Using the &lt;p&gt; Tag</h1>
+
+    <!-- First paragraph -->
+    <p>
+        This is the <strong>first paragraph</strong>. The &lt;p&gt; tag defines a paragraph in HTML.
+        Browsers automatically add a margin before and after each paragraph element,
+        creating clear visual separation between blocks of text.
+    </p>
+
+    <!-- Second paragraph -->
+    <p>
+        This is the <strong>second paragraph</strong>. Notice how each paragraph starts on a new line
+        and has space above and below it. This spacing is applied automatically by
+        the browser's default stylesheet — no extra tags are needed.
+    </p>
+
+    <!-- Third paragraph -->
+    <p>
+        This is the <strong>third paragraph</strong>. The &lt;p&gt; tag is a block-level element,
+        meaning it always takes up the full width available and forces the next element
+        to start on a new line below it.
+    </p>
+
+    <!-- Fourth paragraph showing nested inline content -->
+    <p>
+        This is the <strong>fourth paragraph</strong>. Paragraphs can contain other
+        inline elements inside them, such as <em>italicized text</em>, <strong>bold text</strong>,
+        or even <a href="#">hyperlinks</a>. The paragraph acts as a container for
+        inline-level content.
+    </p>
+
+    <!-- Fifth paragraph -->
+    <p>
+        This is the <strong>fifth paragraph</strong>. In HTML, any whitespace (spaces, tabs,
+        newlines) inside a &lt;p&gt; tag is collapsed into a single space. To preserve
+        whitespace, you would need the &lt;pre&gt; tag instead (demonstrated in Task 5).
+    </p>
+
+</body>
+
+</html>

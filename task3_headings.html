@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- Task 3: Heading Tags from <h1> to <h6> -->
+<!-- Demonstrates all six levels of HTML headings and their relative sizes -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 - Heading Tags</title>
+
+    <style>
+        body {
+            font-family: 'Trebuchet MS', sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #1a1a2e;
+            color: #eee;
+        }
+
+        .label {
+            font-size: 12px;
+            color: #aaa;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .heading-card {
+            background-color: #16213e;
+            border: 1px solid #0f3460;
+            border-radius: 8px;
+            padding: 20px 25px;
+            margin: 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .tag-badge {
+            background-color: #0f3460;
+            color: #e94560;
+            font-family: monospace;
+            font-size: 13px;
+            padding: 4px 10px;
+            border-radius: 4px;
+            min-width: 35px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        /* Heading styles */
+        h1 { color: #e94560; font-size: 2.2em;  margin: 0; }
+        h2 { color: #f5a623; font-size: 1.8em;  margin: 0; }
+        h3 { color: #7ed321; font-size: 1.5em;  margin: 0; }
+        h4 { color: #4a90e2; font-size: 1.2em;  margin: 0; }
+        h5 { color: #bd10e0; font-size: 1.0em;  margin: 0; }
+        h6 { color: #9b9b9b; font-size: 0.85em; margin: 0; }
+
+        .intro {
+            background-color: #16213e;
+            border-left: 4px solid #e94560;
+            padding: 15px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p class="label">Task 3 &mdash; Heading Tags</p>
+
+    <!-- Introduction paragraph -->
+    <div class="intro">
+        HTML provides <strong>six levels of headings</strong> — from &lt;h1&gt; (largest and most
+        important) to &lt;h6&gt; (smallest and least important). Headings are block-level
+        elements and help structure the content of a webpage for both users and search engines.
+    </div>
+
+    <!-- h1 heading - Most important, used once per page typically -->
+    <div class="heading-card">
+        <span class="tag-badge">&lt;h1&gt;</span>
+        <h1>Heading Level 1 — Page Title</h1>
+    </div>
+
+    <!-- h2 heading - Section titles -->
+    <div class="heading-card">
+        <span class="tag-badge">&lt;h2&gt;</span>
+        <h2>Heading Level 2 — Section Title</h2>
+    </div>
+
+    <!-- h3 heading - Sub-section titles -->
+    <div class="heading-card">
+        <span class="tag-badge">&lt;h3&gt;</span>
+        <h3>Heading Level 3 — Sub-section Title</h3>
+    </div>
+
+    <!-- h4 heading - Minor headings -->
+    <div class="heading-card">
+        <span class="tag-badge">&lt;h4&gt;</span>
+        <h4>Heading Level 4 — Minor Heading</h4>
+    </div>
+
+    <!-- h5 heading - Small headings -->
+    <div class="heading-card">
+        <span class="tag-badge">&lt;h5&gt;</span>
+        <h5>Heading Level 5 — Small Heading</h5>
+    </div>
+
+    <!-- h6 heading - Smallest heading -->
+    <div class="heading-card">
+        <span class="tag-badge">&lt;h6&gt;</span>
+        <h6>Heading Level 6 — Smallest Heading</h6>
+    </div>
+
+</body>
+
+</html>
